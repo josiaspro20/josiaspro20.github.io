@@ -1,0 +1,8 @@
+# VERTEXA — app-ads.txt (Google AdMob Authorized Sellers)
+# Instructions :
+# 1. Connectez-vous à https://admob.google.com -> Applications -> Voir toutes les applications -> app-ads.txt
+# 2. Copiez votre identifiant éditeur (pub-XXXXXXXXXXXXXXXX) et remplacez la ligne ci-dessous.
+# 3. Une fois hébergé à la racine de votre domaine (ou GitHub Pages), Google AdMob vérifiera ce fichier sous 24-48h.
+#
+# Remplacez pub-0000000000000000 par votre vrai Publisher ID AdMob :
+google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
